@@ -25,7 +25,13 @@ The `sensitivity` folder contains the sensitivity analysis for grid dimension, m
 
 The `EmpiricalDegrees` folder estimates recorded consumer degree for the species represented in the thermal analysis using GloBI, and for all consumers in the TetraEU metaweb. Run `MainEmpiricalDegrees.R` followed by `PlotEmpiricalDegrees.R`.
 
-NOTE: The compiled thermal data is now available in this repository for easy access but it'll be removed after the reviewing process since we don't own the data. After the reviewing period, you can email me at nicolasmerino41@gmail.com and I'll provide the .csv's. They can also be found in the original sources (ThermoFresh, GlobTherm, Comte & Olden 2017, GloBI & TETRA‐EU 1.0) but that would require you some data mining you probably want to avoid :)
+## ➡️ Running order
+
+All analyses can be run independently, with two exceptions:
+1. `sdm/PlotFigure3.R` requires both the main simulation and SDM outputs
+2. `ThermalAnalysis/FigureS6.R` requires both the thermal-analysis and empirical-degree outputs.
+
+Run those analyses first, or use the outputs already supplied in the repository.
 
 ## 🗂️ Repository structure
 
