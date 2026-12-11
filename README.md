@@ -7,7 +7,7 @@
 Official repository for the paper:
 > **"When trophic interactions affect species distributions"**  
 > *Nicolàs Merino, Núria Galiana, Miguel B. Araújo*  
-> Ecology Letters, 2026
+> Ecology Letters, 2027
 
 ## 📌 Overview
 
